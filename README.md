@@ -1,16 +1,33 @@
-# flutter_cloud_lab
+# Cloud Lab
 
-A new Flutter project.
+A Flutter Material 3 dashboard for lab balances, recent activity, and appearance settings.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Welcome dashboard with statistics cards and recent transactions
+- Activity list with income, expense, and pending filters
+- Bottom navigation for Home, Activity, and Settings
+- Light, dark, and system theme support
+- Responsive layout for compact and wide screens
 
-A few resources to get you started if this is your first Flutter project:
+## Architecture
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+The app uses a lightweight clean architecture:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- `domain` holds entities, repository contracts, and use cases
+- `data` provides the local sample data source and repository implementation
+- `presentation` contains screens, reusable widgets, and controllers
+
+## Run
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Test
+
+```bash
+flutter analyze
+flutter test
+```
