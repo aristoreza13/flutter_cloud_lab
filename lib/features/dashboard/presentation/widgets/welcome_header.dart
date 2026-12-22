@@ -49,7 +49,7 @@ class WelcomeHeader extends StatelessWidget {
                 ),
                 const SizedBox(height: 8),
                 Text(
-                  'Your Cloud Lab workspace is up to date.',
+                  'Balances and activity are current.',
                   style: textTheme.bodyMedium?.copyWith(
                     color: colorScheme.onPrimary.withValues(alpha: 0.9),
                   ),

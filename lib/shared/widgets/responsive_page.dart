@@ -13,14 +13,21 @@ class ResponsivePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Align(
-      alignment: Alignment.topCenter,
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(
-          maxWidth: Breakpoints.contentMaxWidth,
-        ),
-        child: Padding(padding: padding, child: child),
-      ),
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final width = constraints.maxWidth > Breakpoints.contentMaxWidth
+            ? Breakpoints.contentMaxWidth
+            : constraints.maxWidth;
+
+        return Align(
+          alignment: Alignment.topCenter,
+          child: SizedBox(
+            width: width,
+            height: constraints.maxHeight,
+            child: Padding(padding: padding, child: child),
+          ),
+        );
+      },
     );
   }
 }
