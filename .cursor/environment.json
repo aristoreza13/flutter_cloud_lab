@@ -1,0 +1,11 @@
+{
+    "platform": "macos",
+    "install": "brew install --cask flutter && flutter --version && flutter precache --ios && flutter pub get",
+    "terminals": [
+      {
+        "name": "Flutter Doctor",
+        "command": "flutter doctor -v"
+      }
+    ]
+  }
+  
